@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Hassan Ali — Full Stack Developer</title>
+  <meta name="description"
+    content="Hassan Ali — Software Engineering Student & Full Stack Developer. Building clean, fast, and useful web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <meta name="keywords"
+    content="Hassan Ali, Full Stack Developer, Software Engineer, React Developer, Node.js, Spring Boot, Next.js, Flutter, Islamabad, Bahria University" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data for ATS & SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hassan Ali",
+    "jobTitle": "Full Stack Developer",
+    "url": "https://hassan-ali-portfolio-one.vercel.app",
+    "sameAs": [
+      "https://github.com/hassanzameer55",
+      "https://www.linkedin.com/in/hassan-ali-546904288"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Bahria University, Islamabad"
+    },
+    "description": "Software Engineering Student & Full Stack Developer experienced in React, Next.js, Flutter, Node.js, and Spring Boot."
+  }
+  </script>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body id="top">
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-wrap">
+      <a href="#home" class="nav-logo">Hassan Ali</a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-a active" id="nav-home">Home</a></li>
+        <li><a href="#projects" class="nav-a" id="nav-projects">Projects</a></li>
+        <li><a href="#skills" class="nav-a" id="nav-skills">Skills</a></li>
+        <li><a href="#about" class="nav-a" id="nav-about">About</a></li>
+        <li><a href="#contact" class="nav-a" id="nav-contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="hamburger" id="ham" aria-label="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home" class="mn-link">Home</a>
+      <a href="#projects" class="mn-link">Projects</a>
+      <a href="#skills" class="mn-link">Skills</a>
+      <a href="#about" class="mn-link">About</a>
+      <a href="#contact" class="mn-link">Contact</a>
+      <a href="Hassan%20Resume.pdf" target="_blank" class="mn-link">Resume</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <!-- LEFT -->
+        <div class="hero-left">
+          <h1 class="hero-h1">Hi, I'm <span class="grad-text">Hassan Ali</span></h1>
+          <p class="hero-role">Software Engineering Student | Full Stack Developer</p>
+          <p class="hero-sub">BS Software Engineering · Bahria University, Islamabad</p>
+          <p class="hero-desc">I build full-stack web apps, mobile apps, and AI tools — whatever the project needs.</p>
+
+          <!-- Social Icons -->
+          <div class="social-row">
+            <a href="https://github.com/hassanzameer55" target="_blank" class="social-icon" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/hassan-ali-546904288" target="_blank" class="social-icon"
+              title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 110-4.14 2.07 2.07 0 010 4.14zM3.56 20.45h3.56V9H3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z" />
+              </svg>
+            </a>
+            <a href="mailto:hassanaliofficial55@gmail.com" class="social-icon" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M2 7l10 7 10-7" />
+              </svg>
+            </a>
+          </div>
+
+
+
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="#projects" class="btn-primary">View My Work →</a>
+            <a href="Hassan%20Resume.pdf" download class="btn-secondary" aria-label="Download My Resume">Download Resume
+              ↓</a>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-right">
+          <div class="avatar-wrap">
+            <div class="avatar-ring">
+              <img src="Professtional.jpeg" alt="Hassan Ali" class="avatar-img" />
+            </div>
+          </div>
+          <div class="stat-cards">
+            <div class="stat-card">
+              <span class="stat-num grad-text">15+</span>
+              <span class="stat-lbl">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num grad-text">10+</span>
+              <span class="stat-lbl">Technologies</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num grad-text">6th</span>
+              <span class="stat-lbl">Semester</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section bg-light">
+      <div class="container">
+        <h2 class="sec-title">Featured Projects</h2>
+        <p class="sec-sub">A selection of my work showcasing full-stack development, mobile apps, and AI systems.</p>
+
+        <div class="filter-row" id="filterRow">
+          <button class="fb active" data-f="all">All</button>
+          <button class="fb" data-f="personal">Personal</button>
+          <button class="fb" data-f="uni">University</button>
+          <button class="fb" data-f="freelance">Freelance</button>
+        </div>
+
+        <div class="proj-grid" id="projGrid">
+
+          <div class="proj-card" data-c="personal">
+
+            <div class="pc-top">
+              <div style="display:flex; gap:0.4rem;">
+                <span class="pc-cat cat-ai">AI / Full Stack</span>
+                <span class="pc-status status-live">Live</span>
+              </div>
+              <a href="https://ai-smart-assistant-platform.vercel.app" target="_blank" class="pc-live-link"
+                title="View Live Site">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+            <h3 class="pc-title">AI MedBot</h3>
+            <p class="pc-desc">AI health assistant with <strong>chatbot</strong>, symptom checker, and <strong>report
+                analyzer</strong>. Multi-AI provider support with full authentication.</p>
+            <div class="pc-tags">
+              <span>FastAPI</span><span>React</span><span>Vite</span><span>SQLite</span><span>Docker</span>
+            </div>
+          </div>
+
+          <div class="proj-card" data-c="personal">
+
+            <div class="pc-top">
+              <span class="pc-cat cat-web">E-Commerce</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">WonderLand Toy Store</h3>
+            <p class="pc-desc"><strong>Django</strong> e-commerce platform with <strong>Stripe payments</strong>,
+              inventory management, order tracking, and admin dashboard.</p>
+            <div class="pc-tags">
+              <span>Django</span><span>Python</span><span>PostgreSQL</span><span>Stripe</span><span>JS</span>
+            </div>
+          </div>
+
+          <div class="proj-card" data-c="freelance">
+
+            <div class="pc-top">
+              <span class="pc-cat cat-mobile">Mobile</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">ShopEase</h3>
+            <p class="pc-desc">Android e-commerce app with <strong>real-time search</strong>, cart, checkout, order
+              history, and admin panel using <strong>MVVM</strong> architecture.</p>
+            <div class="pc-tags"><span>Java</span><span>XML</span><span>Firebase</span><span>MVVM</span></div>
+          </div>
+
+          <div class="proj-card" data-c="uni">
+
+            <div class="pc-top">
+              <span class="pc-cat cat-ai">AI / Web</span>
+              <span class="pc-status status-ongoing">Ongoing</span>
+            </div>
+            <h3 class="pc-title">AI Speech Fluency Monitor</h3>
+            <p class="pc-desc">AI-based <strong>speech analysis</strong> with transcription, stutter detection,
+              analytics,
+              and guided practice powered by <strong>Whisper AI</strong>.</p>
+            <div class="pc-tags">
+              <span>React.js</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Whisper
+                AI</span>
+            </div>
+          </div>
+
+          <div class="proj-card" data-c="uni">
+
+            <div class="pc-top">
+              <span class="pc-cat cat-ai">AI / Full Stack</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">PrepWise</h3>
+            <p class="pc-desc"><strong>AI-powered mock interview</strong> system with structured feedback and
+              performance
+              analysis for technical interview preparation.</p>
+            <div class="pc-tags"><span>Next.js</span><span>TypeScript</span><span>.NET Core</span><span>SQL
+                Server</span>
+            </div>
+          </div>
+
+          <div class="proj-card" data-c="uni">
+            <div class="pc-top">
+              <span class="pc-cat cat-web">Full Stack</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">ToyFlowPro</h3>
+            <p class="pc-desc">E-commerce platform with product browsing, cart, checkout, <strong>order
+                tracking</strong>,
+              and admin dashboard with <strong>JWT</strong> auth.</p>
+            <div class="pc-tags"><span>React</span><span>TypeScript</span><span>Spring
+                Boot</span><span>H2</span><span>JWT</span></div>
+          </div>
+
+          <div class="proj-card" data-c="uni">
+            <div class="pc-top">
+              <span class="pc-cat cat-desktop">Desktop</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">Social Media Application</h3>
+            <p class="pc-desc">Desktop social platform with <strong>real-time messaging</strong>, posts, likes,
+              comments,
+              and notifications via <strong>WebSocket</strong> + MVC.</p>
+            <div class="pc-tags"><span>JavaFX</span><span>MySQL</span><span>WebSocket</span></div>
+          </div>
+
+          <div class="proj-card" data-c="uni">
+
+            <div class="pc-top">
+              <span class="pc-cat cat-desktop">Desktop / OS</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">Linux File Management System</h3>
+            <p class="pc-desc">GUI-based Linux file manager with <strong>authentication</strong>, GPG encryption,
+              compression, and activity logging via Zenity.</p>
+            <div class="pc-tags"><span>Bash</span><span>Zenity</span><span>GPG</span><span>TAR</span></div>
+          </div>
+
+          <div class="proj-card" data-c="uni">
+            <div class="pc-top">
+              <span class="pc-cat cat-web">Backend</span>
+              <span class="pc-status status-done">Completed</span>
+            </div>
+            <h3 class="pc-title">University Management System</h3>
+            <p class="pc-desc">Backend system managing students, faculty, courses, and results using efficient
+              <strong>data structures</strong> with SFML GUI.
+            </p>
+            <div class="pc-tags"><span>C++</span><span>MySQL</span><span>SFML</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="sec-title">Skills &amp; Technologies</h2>
+        <p class="sec-sub">Core technologies across full-stack development, databases, and modern tooling.</p>
+
+        <div class="skills-cats">
+
+          <div class="sc-card">
+            <h3 class="sc-h"><span>🎨</span> Frontend</h3>
+            <div class="skill-bars">
+              <div class="sb-item"><span>Flutter</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="35%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>TypeScript</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="40%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>React / Next.js</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="60%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>HTML / CSS</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="65%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sc-card">
+            <h3 class="sc-h"><span>⚙️</span> Backend</h3>
+            <div class="skill-bars">
+              <div class="sb-item"><span>FastAPI / Django</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="40%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>ASP.NET Core</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="35%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>Node.js / Express</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="60%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>Spring Boot</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="55%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sc-card">
+            <h3 class="sc-h"><span>🗄️</span> Database</h3>
+            <div class="skill-bars">
+              <div class="sb-item"><span>MongoDB</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="35%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>Firebase</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="40%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>PostgreSQL</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="60%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>MySQL</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="60%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sc-card">
+            <h3 class="sc-h"><span>🔧</span> DevOps &amp; Tools</h3>
+            <div class="skill-bars">
+              <div class="sb-item"><span>Docker</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="35%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>Bash Scripting</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="30%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>Git / GitHub</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="65%"></div>
+                </div>
+              </div>
+              <div class="sb-item"><span>REST APIs / JWT</span>
+                <div class="sb-track">
+                  <div class="sb-fill" style="width:0%" data-w="60%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="comp-title">Languages &amp; Other Technologies</h3>
+        <div class="comp-tags">
+          <span>JavaScript</span><span>Python</span><span>Java</span><span>C++</span>
+          <span>Dart</span><span>WebSocket</span><span>Whisper AI</span><span>Cisco Packet Tracer</span>
+          <span>Visual Paradigm</span><span>UML</span><span>Jira</span><span>SFML</span>
+          <span>JavaFX</span><span>SQLite</span><span>H2</span><span>Stripe API</span>
+        </div>
+
+        <div class="skills-stats">
+          <div class="ss-item"><span class="ss-num">10+</span><span class="ss-lbl">Core Technologies</span></div>
+          <div class="ss-item"><span class="ss-num">15+</span><span class="ss-lbl">Projects Completed</span></div>
+          <div class="ss-item"><span class="ss-num">6</span><span class="ss-lbl">Frameworks Mastered</span></div>
+          <div class="ss-item"><span class="ss-num">3+</span><span class="ss-lbl">Languages Known</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section bg-light">
+      <div class="container">
+        <h2 class="sec-title">About Me</h2>
+        <p class="sec-sub">Software Engineering student focused on building fast and useful applications.</p>
+
+        <div class="about-grid">
+          <div class="about-left">
+            <div class="about-avatar">
+              <div class="avatar-ring lg">
+                <img src="Professtional.jpeg" alt="Hassan Ali" class="avatar-img" />
+              </div>
+            </div>
+            <h3 class="about-name">Hassan Ali</h3>
+            <p class="about-role">Software Engineering Student</p>
+
+
+            <div class="about-details">
+              <div class="ad-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Islamabad, Pakistan</span>
+              </div>
+              <div class="ad-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>hassanaliofficial55@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div class="about-card">
+              <h3>Professional Summary</h3>
+              <p>I'm a Software Engineering student at Bahria University, 6th semester. I build full-stack web apps,
+                mobile apps, and AI tools — whatever the project needs. I interned at the Pakistan Bureau of Statistics
+                where I shipped a real app for actual users, and I've built 15+ projects on my own just because I enjoy
+                it. Currently looking for an internship where I can do real work and keep growing.</p>
+            </div>
+
+            <div class="about-card">
+              <h3>Experience</h3>
+              <div class="exp-item">
+                <div class="exp-top">
+                  <div>
+                    <h4 class="exp-role">Flutter Developer Intern</h4>
+                    <p class="exp-org">Pakistan Bureau of Statistics</p>
+                  </div>
+                  <span class="exp-badge">Internship</span>
+                </div>
+                <p class="exp-desc">Developed a cross-platform mobile application for data visualization and management.
+                  Built multiple screens with theme switching and multilingual support. Integrated REST APIs and
+                  displayed
+                  data using charts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container contact-wrap">
+        <h2 class="sec-title">Get In Touch</h2>
+        <p class="sec-sub">Open to internships, freelance work, and collaboration. Let's build something great together.
+        </p>
+
+        <div class="contact-form-container reveal">
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" placeholder="Full name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="email@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea name="message" id="message" rows="5" placeholder="How can I help you?" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn-secondary" id="form-submit">
+                <span>Send Message</span>
+              </button>
+              <div id="form-status"></div>
+            </div>
+          </form>
+        </div>
+        <div class="contact-cards">
+          <a href="mailto:hassanaliofficial55@gmail.com" class="cc" aria-label="Send an email to Hassan Ali">
+            <div class="cc-icon" aria-hidden="true">✉️</div>
+            <h3>Email</h3>
+            <p>hassanaliofficial55@gmail.com</p>
+          </a>
+          <a href="https://www.linkedin.com/in/hassan-ali-546904288" target="_blank" class="cc"
+            aria-label="Visit Hassan Ali's LinkedIn profile">
+            <div class="cc-icon" aria-hidden="true">💼</div>
+            <h3>LinkedIn</h3>
+            <p>hassan-ali-546904288</p>
+          </a>
+          <a href="https://github.com/hassanzameer55" target="_blank" class="cc"
+            aria-label="Visit Hassan Ali's GitHub profile">
+            <div class="cc-icon" aria-hidden="true">🐙</div>
+            <h3>GitHub</h3>
+            <p>hassanzameer55</p>
+          </a>
+        </div>
+
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="ft-brand">
+        <p class="ft-name">Hassan Ali</p>
+        <p class="ft-title-sm">Full-Stack & Mobile Developer</p>
+        <p class="ft-loc">📍 Islamabad, Pakistan</p>
+      </div>
+      <div class="ft-links">
+        <p class="ft-head">Quick Links</p>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="Hassan%20Resume.pdf" target="_blank">Resume</a>
+      </div>
+      <div class="ft-connect">
+        <p class="ft-head">Connect</p>
+        <div class="ft-socials">
+          <a href="https://github.com/hassanzameer55" target="_blank" class="social-icon sm">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+            <span class="soc-label">GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/hassan-ali-546904288" target="_blank" class="social-icon sm">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 110-4.14 2.07 2.07 0 010 4.14zM3.56 20.45h3.56V9H3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z" />
+            </svg>
+            <span class="soc-label">LinkedIn</span>
+          </a>
+          <a href="mailto:hassanaliofficial55@gmail.com" class="social-icon sm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="M2 7l10 7 10-7" />
+            </svg>
+            <span class="soc-label">Email</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Hassan Ali. All rights reserved.</p>
+      <p>Open to new opportunities · BS Software Engineering, Bahria University</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+
+</html>
