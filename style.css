@@ -236,6 +236,14 @@ ul{list-style:none}
 .about-card h3{font-size:1.2rem;font-weight:800;color:var(--text);margin-bottom:1rem;border-bottom:1px solid var(--border);padding-bottom:.8rem}
 .about-card p{font-size:.95rem;color:var(--muted);line-height:1.75;margin-bottom:1rem}
 .about-card p:last-child{margin-bottom:0}
+.exp-item{padding-bottom:1.2rem;margin-bottom:1.2rem;border-bottom:1px solid var(--border)}
+.exp-item:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
+.exp-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:.5rem}
+.exp-role{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:.15rem}
+.exp-org{font-size:.88rem;font-weight:600;color:var(--accent);margin-bottom:.1rem}
+.exp-date{font-size:.8rem;color:var(--muted);margin-bottom:0}
+.exp-badge{flex-shrink:0;font-size:.72rem;font-weight:700;padding:.25rem .7rem;border-radius:99px;background:rgba(99,102,241,0.1);color:#6366f1;border:1px solid rgba(99,102,241,0.2);white-space:nowrap}
+.exp-desc{font-size:.9rem;color:var(--muted);line-height:1.7;margin-bottom:0!important}
 
 /* ===== RESUME ===== */
 .resume-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem;margin-top:1rem}
